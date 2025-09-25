@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(216, 216, 216);
+}
+.lorem-1{
+    color: rgb(14, 83, 83);
+}
+.lorem-2{
+    color: rgb(29, 173, 173);
+}
+.lorem-3{
+    color: rgb(71, 9, 153);
+}
+.lorem-4{
+    color: rgb(179, 9, 9);
+}
+.lorem-5{
+    color: rgb(180, 10, 180);
+}
+h1{
+    color: blue;
+}
